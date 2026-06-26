@@ -358,6 +358,7 @@
     justify-content: space-between;
     flex-direction: column;
     gap: 10px;
+    flex-shrink: calc(20px);
 }
 
 .endbar .tel {
@@ -370,3 +371,5 @@
     flex-direction: column;
     gap: 15px   ;
 }
+
+
